@@ -1,0 +1,2 @@
+rep,timer,ticks_per_ns,empty_median_ns
+10,rdtscp_lfence,2.91812806021,37

@@ -1,0 +1,296 @@
+{
+  "start_utc": "2026-12-10T03:35:49.291606+00:00",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "machine": "AMD64",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "compiler": "g++ (GCC) 16.2.0\nCopyright (C) 2026 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+  "build_command": [
+    "g++",
+    "-std=c++20",
+    "-O3",
+    "-DNDEBUG",
+    "-Wall",
+    "-Wextra",
+    "-pthread",
+    "project4-concurrency/src/main.cpp",
+    "-o",
+    "build/project4-concurrency/bench.exe"
+  ],
+  "repetitions": 5,
+  "topology": "core,efficiency_class,logical_ids\n0,1,0 1 \n1,1,2 3 \n2,1,4 5 \n3,1,6 7 \n4,1,8 9 \n5,1,10 11 \n6,0,12 \n7,0,13 \n8,0,14 \n9,0,15 \n10,0,16 \n11,0,17 \n12,0,18 \n13,0,19",
+  "executable_sha256": "ebae1996528703f72d2cc85a1232650ebf000a8bc73be3964600eb4565b65020",
+  "perf_counter_resolution_s": 1e-07,
+  "placement": "Main thread pinned to first core. Workers use one logical CPU per core in topology order.",
+  "frequency_control": "Existing system power policy, turbo and background activity uncontrolled.",
+  "cpu": "{\"Name\":\"13th Gen Intel(R) Core(TM) i7-13800H\",\"NumberOfCores\":14,\"NumberOfLogicalProcessors\":20,\"MaxClockSpeed\":2500}",
+  "memory_bytes": "33999495168",
+  "power_plan": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)",
+  "caches": [
+    {
+      "level": 1,
+      "bytes": 49152,
+      "type": "data",
+      "line_bytes": 64,
+      "logical_cpu_mask": "0x3"
+    },
+    {
+      "level": 1,
+      "bytes": 32768,
+      "type": "instruction",
+      "line_bytes": 64,
+      "logical_cpu_mask": "0x3"
+    },
+    {
+      "level": 2,
+      "bytes": 1310720,
+      "type": "unified",
+      "line_bytes": 64,
+      "logical_cpu_mask": "0x3"
+    },
+    {
+      "level": 1,
+      "bytes": 49152,
+      "type": "data",
+      "line_bytes": 64,
+      "logical_cpu_mask": "0xc"
+    },
+    {
+      "level": 1,
+      "bytes": 32768,
+      "type": "instruction",
+      "line_bytes": 64,
+      "logical_cpu_mask": "0xc"
+    },
+    {
+      "level": 2,
+      "bytes": 1310720,
+      "type": "unified",
+      "line_bytes": 64,
+      "logical_cpu_mask": "0xc"
+    },
+    {
+      "level": 1,
+      "bytes": 49152,
+      "type": "data",
+      "line_bytes": 64,
+      "logical_cpu_mask": "0x30"
+    },
+    {
+      "level": 1,
+      "bytes": 32768,
+      "type": "instruction",
+      "line_bytes": 64,
+      "logical_cpu_mask": "0x30"
+    },
+    {
+      "level": 2,
+      "bytes": 1310720,
+      "type": "unified",
+      "line_bytes": 64,
+      "logical_cpu_mask": "0x30"
+    },
+    {
+      "level": 1,
+      "bytes": 49152,
+      "type": "data",
+      "line_bytes": 64,
+      "logical_cpu_mask": "0xc0"
+    },
+    {
+      "level": 1,
+      "bytes": 32768,
+      "type": "instruction",
+      "line_bytes": 64,
+      "logical_cpu_mask": "0xc0"
+    },
+    {
+      "level": 2,
+      "bytes": 1310720,
+      "type": "unified",
+      "line_bytes": 64,
+      "logical_cpu_mask": "0xc0"
+    },
+    {
+      "level": 1,
+      "bytes": 49152,
+      "type": "data",
+      "line_bytes": 64,
+      "logical_cpu_mask": "0x300"
+    },
+    {
+      "level": 1,
+      "bytes": 32768,
+      "type": "instruction",
+      "line_bytes": 64,
+      "logical_cpu_mask": "0x300"
+    },
+    {
+      "level": 2,
+      "bytes": 1310720,
+      "type": "unified",
+      "line_bytes": 64,
+      "logical_cpu_mask": "0x300"
+    },
+    {
+      "level": 1,
+      "bytes": 49152,
+      "type": "data",
+      "line_bytes": 64,
+      "logical_cpu_mask": "0xc00"
+    },
+    {
+      "level": 1,
+      "bytes": 32768,
+      "type": "instruction",
+      "line_bytes": 64,
+      "logical_cpu_mask": "0xc00"
+    },
+    {
+      "level": 2,
+      "bytes": 1310720,
+      "type": "unified",
+      "line_bytes": 64,
+      "logical_cpu_mask": "0xc00"
+    },
+    {
+      "level": 1,
+      "bytes": 32768,
+      "type": "data",
+      "line_bytes": 64,
+      "logical_cpu_mask": "0x1000"
+    },
+    {
+      "level": 1,
+      "bytes": 65536,
+      "type": "instruction",
+      "line_bytes": 64,
+      "logical_cpu_mask": "0x1000"
+    },
+    {
+      "level": 1,
+      "bytes": 32768,
+      "type": "data",
+      "line_bytes": 64,
+      "logical_cpu_mask": "0x2000"
+    },
+    {
+      "level": 1,
+      "bytes": 65536,
+      "type": "instruction",
+      "line_bytes": 64,
+      "logical_cpu_mask": "0x2000"
+    },
+    {
+      "level": 1,
+      "bytes": 32768,
+      "type": "data",
+      "line_bytes": 64,
+      "logical_cpu_mask": "0x4000"
+    },
+    {
+      "level": 1,
+      "bytes": 65536,
+      "type": "instruction",
+      "line_bytes": 64,
+      "logical_cpu_mask": "0x4000"
+    },
+    {
+      "level": 1,
+      "bytes": 32768,
+      "type": "data",
+      "line_bytes": 64,
+      "logical_cpu_mask": "0x8000"
+    },
+    {
+      "level": 1,
+      "bytes": 65536,
+      "type": "instruction",
+      "line_bytes": 64,
+      "logical_cpu_mask": "0x8000"
+    },
+    {
+      "level": 2,
+      "bytes": 2097152,
+      "type": "unified",
+      "line_bytes": 64,
+      "logical_cpu_mask": "0xf000"
+    },
+    {
+      "level": 1,
+      "bytes": 32768,
+      "type": "data",
+      "line_bytes": 64,
+      "logical_cpu_mask": "0x10000"
+    },
+    {
+      "level": 1,
+      "bytes": 65536,
+      "type": "instruction",
+      "line_bytes": 64,
+      "logical_cpu_mask": "0x10000"
+    },
+    {
+      "level": 1,
+      "bytes": 32768,
+      "type": "data",
+      "line_bytes": 64,
+      "logical_cpu_mask": "0x20000"
+    },
+    {
+      "level": 1,
+      "bytes": 65536,
+      "type": "instruction",
+      "line_bytes": 64,
+      "logical_cpu_mask": "0x20000"
+    },
+    {
+      "level": 1,
+      "bytes": 32768,
+      "type": "data",
+      "line_bytes": 64,
+      "logical_cpu_mask": "0x40000"
+    },
+    {
+      "level": 1,
+      "bytes": 65536,
+      "type": "instruction",
+      "line_bytes": 64,
+      "logical_cpu_mask": "0x40000"
+    },
+    {
+      "level": 1,
+      "bytes": 32768,
+      "type": "data",
+      "line_bytes": 64,
+      "logical_cpu_mask": "0x80000"
+    },
+    {
+      "level": 1,
+      "bytes": 65536,
+      "type": "instruction",
+      "line_bytes": 64,
+      "logical_cpu_mask": "0x80000"
+    },
+    {
+      "level": 2,
+      "bytes": 2097152,
+      "type": "unified",
+      "line_bytes": 64,
+      "logical_cpu_mask": "0xf0000"
+    },
+    {
+      "level": 3,
+      "bytes": 25165824,
+      "type": "unified",
+      "line_bytes": 64,
+      "logical_cpu_mask": "0xfffff"
+    }
+  ],
+  "cycle_source": "QueryThreadCycleTime, OS-charged cycles. No hardware LLC or coherence events collected.",
+  "correctness": "PASS",
+  "thread_sanitizer": {
+    "status": "unavailable",
+    "compiler_diagnostic": "In file included from project4-concurrency\\src\\table.hpp:2,\n                 from project4-concurrency\\src\\main.cpp:1:\nshared/bench.hpp:24:9: warning: 'NOMINMAX' redefined\n   24 | #define NOMINMAX\n      |         ^~~~~~~~\nIn file included from w64devkit/lib/gcc/x86_64-w64-mingw32/16.2.0/include/c++/x86_64-w64-mingw32/bits/c++config.h:733,\n                 from w64devkit/lib/gcc/x86_64-w64-mingw32/16.2.0/include/c++/bits/stl_algobase.h:59,\n                 from w64devkit/lib/gcc/x86_64-w64-mingw32/16.2.0/include/c++/algorithm:62,\n                 from shared/bench.hpp:2:\nw64devkit/lib/gcc/x86_64-w64-mingw32/16.2.0/include/c++/x86_64-w64-mingw32/bits/os_defines.h:45:9: note: this is the location of the previous definition\n   45 | #define NOMINMAX 1\n      |         ^~~~~~~~\nw64devkit/bin/ld.exe: cannot find -ltsan: No such file or directory\ncollect2.exe: error: ld returned 1 exit status"
+  },
+  "end_utc": "2026-12-10T03:36:47.300099+00:00"
+}

@@ -1,0 +1,16 @@
+{
+  "cases": 3152,
+  "repetitions": 25,
+  "timing_rows": 78800,
+  "timed_operations": 55562557200,
+  "operation_latency_samples": 1695319560,
+  "stress_trials": 700,
+  "random_stress_operations": 15750000,
+  "figure": "a4-learning-goals.png",
+  "figure_pixels": [
+    6480,
+    11120
+  ],
+  "figure_sha256": "9e77394e33165ec14ca8fb9ee5d03f121021bf34f2261c602dd273b9f6d09258",
+  "figure_source_sha256": "61517d0b9fe454b602cad3e8251ef7ca2ef195f50f962bc4fd79eaf9de857873"
+}

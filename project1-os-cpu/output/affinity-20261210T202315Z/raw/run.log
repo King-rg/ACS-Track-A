@@ -1,0 +1,26 @@
+Selected logical CPUs 0 and 2 from distinct physical cores; both verified P-cores. TSC ns/tick: 0.342653401928
+Finished repetition 1
+Finished repetition 2
+Finished repetition 3
+Finished repetition 4
+Finished repetition 5
+Finished repetition 6
+Finished repetition 7
+Finished repetition 8
+Finished repetition 9
+Finished repetition 10
+Finished repetition 11
+Finished repetition 12
+Finished repetition 13
+Finished repetition 14
+Finished repetition 15
+Finished repetition 16
+Finished repetition 17
+Finished repetition 18
+Finished repetition 19
+Finished repetition 20
+Finished repetition 21
+Finished repetition 22
+Finished repetition 23
+Finished repetition 24
+Final TSC ns/tick: 0.342653552214

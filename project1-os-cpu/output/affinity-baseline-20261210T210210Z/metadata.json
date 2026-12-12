@@ -1,0 +1,16 @@
+{
+  "cpu": "13th Gen Intel(R) Core(TM) i7-13800H",
+  "os": "Microsoft Windows 11 Home",
+  "os_version": "10.0.26300",
+  "power_plan": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)",
+  "compiler": "g++.exe (GCC) 16.2.0",
+  "flags": "-std=c++20 -O3 -Wall -Wextra",
+  "binary_sha256": "4999EB6484723658BFD48DA42B656C2A5FC2DB06C936C3A255D5215CBED42798",
+  "source_sha256": "C3B5FF13B57ECEC721B4272F6D2FBDCA7F367DE5E07468E8A35D511E861718D6",
+  "arguments": "24 --baseline",
+  "condition_order": "All six permutations twice per pinned source CPU",
+  "warm_laps": 3,
+  "scheduler_condition": "Fresh worker per condition; no thread pinning for default. All 20 logical processors eligible. CPU sampled at warm-up boundaries and before/after each timed pass; migrations between endpoints can be missed.",
+  "timer": "RDTSCP calibrated against QueryPerformanceCounter",
+  "scope": "Single Windows machine under current system load. Independent matched measurements within each repetition."
+}

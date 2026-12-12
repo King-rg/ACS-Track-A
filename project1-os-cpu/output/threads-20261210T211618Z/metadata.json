@@ -1,0 +1,16 @@
+{
+  "cpu": "13th Gen Intel(R) Core(TM) i7-13800H",
+  "windows": "10.0.26300",
+  "compiler": "g++.exe (GCC) 16.2.0",
+  "power_plan": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)",
+  "flags": "-std=c++20 -O3 -Wall -Wextra",
+  "benchmark_sha256": "C7A46541D2A01A11C35B49E5B294B6B4E5B2DA9BAE003521916B5E3C8AAC7541",
+  "trial_window_ms": 32,
+  "repetitions": 12,
+  "active_power_frequency_and_background_load": "uncontrolled",
+  "latency": "Per-worker elapsed time divided by completed serial dependent loads, including periodic time/placement checks and any descheduling. Per-trial latency is the worker median.",
+  "throughput": "Sum of completed loads divided by wall time from synchronized release to last worker finish.",
+  "cpu_changes": "Observed logical CPU changes at batch boundaries; may miss intermediate migrations.",
+  "cache_counts": "No hardware miss counters collected; footprint and latency do not directly measure miss counts.",
+  "placement": "P-core IDs rotated by repetition; spread uses one thread per physical core before filling siblings; packed fills siblings before the next physical core. Unpinned workers eligible on all 20 logical processors."
+}

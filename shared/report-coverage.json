@@ -1,0 +1,157 @@
+{
+  "reports": [
+    {
+      "project": "project1-os-cpu",
+      "title": "ACS - Track A Project A1 - CPU Affinity and Cache Performance",
+      "report": "project1-os-cpu/report.pdf",
+      "source_modified_utc": "2026-12-12T02:56:43.949Z",
+      "report_pages": 6,
+      "figures": 3,
+      "runs": [
+        "project1-os-cpu/output/affinity-baseline-20261210T210210Z",
+        "project1-os-cpu/output/threads-20261210T211618Z"
+      ],
+      "sha256": {
+        "project1-os-cpu/report.pdf": "f8518920a2a894e15a577e77588dce47fe0467ea2c630466b17f57f85c3eaa1c",
+        "project1-os-cpu/output/affinity-baseline-20261210T210210Z/raw/trials.csv": "5471b2a2659583bab66ea8246e24362e10a2fce4fa175d08d9bab949cf60088c",
+        "project1-os-cpu/output/affinity-baseline-20261210T210210Z/processed/paired-differences.csv": "693608d49eec642680360dfc0feadbd50299ec1ceb4c9a9bb724efc5aa0ce861",
+        "project1-os-cpu/output/affinity-baseline-20261210T210210Z/processed/summary.csv": "bb0bf9ee0fd5f9149156bb63523751778e5f145fab6b5eb327ace4d7bb010b30",
+        "project1-os-cpu/output/threads-20261210T211618Z/raw/workers.csv": "33e8f7f2521d236cb7fa60d2ae601de8e0c5985152ffeacc03718b71944b5fc7",
+        "project1-os-cpu/output/threads-20261210T211618Z/processed/summary.csv": "f8ab14ecce52da1eaee14091bedea6225744ed04290c7c102a1982bb58bafdf4",
+        "project1-os-cpu/output/threads-20261210T211618Z/processed/trials.csv": "9bea3fc2c3d82ada7861db0111b01526f40091ce3a51f954567c458f98f23397",
+        "project1-os-cpu/output/threads-20261210T211618Z/processed/workers.csv": "c688aa4fb02323db51136193a6630ecdba7b1cbd41d40c165dd30d581575fcb6"
+      }
+    },
+    {
+      "project": "project2-dense-sparse",
+      "title": "ACS - Track A Project A2 - Dense and Sparse Matrix Multiplication",
+      "report": "project2-dense-sparse/report.pdf",
+      "source_modified_utc": "2026-12-12T02:56:44.393Z",
+      "report_pages": 8,
+      "figures": 5,
+      "runs": [
+        "project2-dense-sparse/output/fine-20261211T221913.300501Z"
+      ],
+      "sha256": {
+        "project2-dense-sparse/report.pdf": "5b4db024ece21f7af29be8c9c4066df47e4d2fc54f68fec7c4b41c00309d8110",
+        "project2-dense-sparse/output/fine-20261211T221913.300501Z/manifest.json": "01a28328beb0bf499421b2c7594e87de0bfb3c4c93c853fb1cb5e5ba27e0018b",
+        "project2-dense-sparse/output/fine-20261211T221913.300501Z/processed/per-repetition.csv": "c385b124703f869949df9cde6a6a3ece52a18f9aaa7744565c77035d5ac83fea",
+        "project2-dense-sparse/output/fine-20261211T221913.300501Z/processed/summary.csv": "997644fd5293bce6430649a17e13ca7d0adb193359deebafb0479c29e29ac111"
+      }
+    },
+    {
+      "project": "project3-membership",
+      "title": "ACS - Track A Project A3 - Approximate Membership Filters",
+      "report": "project3-membership/report.pdf",
+      "source_modified_utc": "2026-12-12T02:56:44.805Z",
+      "report_pages": 8,
+      "figures": 5,
+      "runs": [
+        "project3-membership/output/fine-20261211T233232.085176Z"
+      ],
+      "sha256": {
+        "project3-membership/report.pdf": "1f2412524464700fc21052529f03b1c785abd12ee10b6a82b0254a671f1f9098",
+        "project3-membership/output/fine-20261211T233232.085176Z/manifest.json": "1c7e09d02989b7890265f2237000690fe402b8d95339cfbcf9e3e4b1511ebc73",
+        "project3-membership/output/fine-20261211T233232.085176Z/processed/per-repetition.csv": "150c41ee35276d1501ad9b6d636236df9b444514dbdb6f3e053b5b398c7e59fe",
+        "project3-membership/output/fine-20261211T233232.085176Z/processed/summary.csv": "689f3be9765c8924850de419de1b56cc49ae87d20b024438bc302b4b524c5b59"
+      }
+    },
+    {
+      "project": "project4-concurrency",
+      "title": "ACS - Track A Project A4 - Concurrent Data Structures and Memory Coherence",
+      "report": "project4-concurrency/report.pdf",
+      "source_modified_utc": "2026-12-12T02:56:45.123Z",
+      "report_pages": 8,
+      "figures": 5,
+      "runs": [
+        "project4-concurrency/output/fine-20261212T002142.297522Z"
+      ],
+      "sha256": {
+        "project4-concurrency/report.pdf": "ab94061c55e0a7e5902910ee1dc051c30ee61b521c21f9aebc99a5ab50f13b82",
+        "project4-concurrency/output/fine-20261212T002142.297522Z/manifest.json": "18629eef7f126675b94a7dbc729b8a6eabeb8e783f4c284facc716ee6bc097a9",
+        "project4-concurrency/output/fine-20261212T002142.297522Z/processed/per-repetition.csv": "6a19e8d1e0e2ed2964b3e8f0da559c02e29fa6ce528fb5aa534da445e2c6ca29",
+        "project4-concurrency/output/fine-20261212T002142.297522Z/processed/summary.csv": "8207848b957ed0e175c36b2f916fcdb758c8d8de666cf83368b445a1db09aa86"
+      }
+    }
+  ],
+  "campaigns": [
+    {
+      "project": "project1-os-cpu",
+      "run": "20261210T081531.639865Z",
+      "raw_rows": 320,
+      "distinct_cases": 40,
+      "repetitions": 8,
+      "plotted_values": "processed/summary.csv",
+      "replicate_metrics": "processed/per-repetition.csv",
+      "report_pages": 3,
+      "numpy": "2.5.5",
+      "matplotlib": "3.11.2",
+      "sha256": {
+        "project1-os-cpu/output/20261210T081531.639865Z/manifest.json": "8a0caebb29faa2cf25d36dfc983f24cccda2debd0741ed3d886eca5f205e81b8",
+        "project1-os-cpu/output/20261210T081531.639865Z/processed/summary.csv": "61faa826c7f37725e8251047f1ae2270a9dcfdac4bc2df790cf312e20b701eec",
+        "project1-os-cpu/output/20261210T081531.639865Z/report.pdf": "13a5d3b3170244b2da598ff4a11b784fdd2945ea03e85ebc55e9d019671d7aca"
+      }
+    },
+    {
+      "project": "project2-dense-sparse",
+      "run": "20261210T033502.853609Z",
+      "raw_rows": 375,
+      "distinct_cases": 75,
+      "repetitions": 5,
+      "plotted_values": "processed/summary.csv",
+      "replicate_metrics": "processed/per-repetition.csv",
+      "report_pages": 5,
+      "numpy": "2.5.5",
+      "matplotlib": "3.11.2",
+      "sha256": {
+        "project2-dense-sparse/output/20261210T033502.853609Z/manifest.json": "d292e7f3211e6945b01c4ddacc720483560df9476f3597efc28d94be22896ba3",
+        "project2-dense-sparse/output/20261210T033502.853609Z/processed/summary.csv": "09d6fbf0624aea54d79f0c6df14e7543246900b4e35cf1bf796109035b960768",
+        "project2-dense-sparse/output/20261210T033502.853609Z/report.pdf": "bab6545567d73d3216bd447a0de4425fe1cca727554628e1c73789b3f73d8ae9"
+      }
+    },
+    {
+      "project": "project3-membership",
+      "run": "20261210T034114.004974Z",
+      "raw_rows": 275,
+      "distinct_cases": 55,
+      "repetitions": 5,
+      "plotted_values": "processed/summary.csv",
+      "replicate_metrics": "processed/per-repetition.csv",
+      "report_pages": 5,
+      "numpy": "2.5.5",
+      "matplotlib": "3.11.2",
+      "sha256": {
+        "project3-membership/output/20261210T034114.004974Z/manifest.json": "a156e0a19da529ed71f66b461922d0308b98e679433e765c45c7038ef6554bcd",
+        "project3-membership/output/20261210T034114.004974Z/processed/summary.csv": "72ec6a5894bc08e6ad7b1c99d9ea6c137dd56d2fd652111261d2d033aa0d4fd5",
+        "project3-membership/output/20261210T034114.004974Z/report.pdf": "2a5766078243ed9b17bca37bdfa83420d1ccdb9a3d5550a3113700f2fd587b9f"
+      }
+    },
+    {
+      "project": "project4-concurrency",
+      "run": "20261210T033549.290606Z",
+      "raw_rows": 700,
+      "distinct_cases": 140,
+      "repetitions": 5,
+      "plotted_values": "processed/summary.csv",
+      "replicate_metrics": "processed/per-repetition.csv",
+      "report_pages": 4,
+      "numpy": "2.5.5",
+      "matplotlib": "3.11.2",
+      "sha256": {
+        "project4-concurrency/output/20261210T033549.290606Z/manifest.json": "f2bfe67482024044ae5b02bcb1cda49f0330e09e803b2be736aff54f8d3829e4",
+        "project4-concurrency/output/20261210T033549.290606Z/processed/summary.csv": "074a914d8fa3c231d31755b6562ca01db2a9c92820c95b99ccebc7af5e290f11",
+        "project4-concurrency/output/20261210T033549.290606Z/report.pdf": "e61ca70c013cabb78dfbbccc992468517789ba23fd6dd160cbaf405ca54717b5"
+      }
+    }
+  ],
+  "total_pinned_rows": 1670,
+  "total_pinned_cases": 310,
+  "additional_pilot": "project3-membership/output/20261210T033528.978130Z",
+  "a1_historical_smt": "project1-os-cpu/output/20261210T033400.499848Z",
+  "a1_driver_diagnostics": {
+    "trials": 24,
+    "verified_prefetch_off_trials": 0,
+    "included_in_pinned_rows": false,
+    "directory": "project1-os-cpu/output/20261210T081531.639865Z/supplement/mlc"
+  }
+}

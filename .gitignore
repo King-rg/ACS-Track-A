@@ -1,0 +1,10 @@
+build/
+__pycache__/
+.venv/
+*.exe
+
+# Local notes, working files and course handouts
+/PROJECT.md
+/sources/
+/output/pdf/
+/tmp/

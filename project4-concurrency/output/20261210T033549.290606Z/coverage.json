@@ -1,0 +1,11 @@
+{
+  "run": "20261210T033549.290606Z",
+  "raw_rows": 700,
+  "distinct_cases": 140,
+  "repetitions": 5,
+  "plotted_values": "processed/summary.csv",
+  "replicate_metrics": "processed/per-repetition.csv",
+  "report_pages": 4,
+  "numpy": "2.5.5",
+  "matplotlib": "3.11.2"
+}

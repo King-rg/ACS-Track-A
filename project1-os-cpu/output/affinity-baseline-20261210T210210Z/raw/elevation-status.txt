@@ -1,0 +1,2 @@
+Elevated: True
+This command cannot be run due to the error: An Application Control policy has blocked this file.

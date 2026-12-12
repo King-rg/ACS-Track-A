@@ -1,0 +1,8 @@
+{
+  "started_utc": "2026-12-10T08:14:10.0944881+00:00",
+  "ended_utc": "2026-12-10T08:15:00.8582574+00:00",
+  "elevated": true,
+  "version": "3.13",
+  "archive_sha256": "A8537E8FF3FAD626D75A383FABC224CCC4CC98A0111C9989F7FB26B639F12019",
+  "control": "-e preserves the as-found setting; -e0 requests driver control during idle latency. No independent register readback."
+}

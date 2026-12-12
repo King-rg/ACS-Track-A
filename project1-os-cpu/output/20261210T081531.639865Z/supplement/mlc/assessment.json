@@ -1,0 +1,22 @@
+{
+  "version": "3.13",
+  "trials": 24,
+  "driver_requested_trials": 12,
+  "driver_control_verified": false,
+  "rejected_driver_trials": [
+    "r1-16-e0.txt",
+    "r1-4096-e0.txt",
+    "r1-65536-e0.txt",
+    "r2-4096-e0.txt",
+    "r2-65536-e0.txt",
+    "r2-16-e0.txt",
+    "r3-65536-e0.txt",
+    "r3-16-e0.txt",
+    "r3-4096-e0.txt",
+    "r4-16-e0.txt",
+    "r4-4096-e0.txt",
+    "r4-65536-e0.txt"
+  ],
+  "status": "Excluded from a prefetch on/off comparison. All -e0 logs reported an unopened driver and unchanged hardware prefetch settings.",
+  "reference": "https://www.intel.com/content/www/us/en/developer/articles/tool/intelr-memory-latency-checker.html"
+}

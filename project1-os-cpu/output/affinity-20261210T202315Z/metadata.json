@@ -1,0 +1,23 @@
+{
+  "cpu": "13th Gen Intel(R) Core(TM) i7-13800H",
+  "os": "Microsoft Windows 11 Home",
+  "os_version": "10.0.26300",
+  "power_plan": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)",
+  "compiler": "g++.exe (GCC) 16.2.0",
+  "flags": "-std=c++20 -O3 -Wall -Wextra",
+  "logical_processors": [
+    0,
+    2
+  ],
+  "source_file_sha256": "FB3B20AA20CADAE46B2629A04C36AFF34499BCE8FF6C7AD2614894EF322B24CD",
+  "binary_sha256": "C35EF132FB09C0B442F600504892E9F8D70275942C5EE3B05CF10009D8910527",
+  "repetitions": 24,
+  "timed_passes": 2208,
+  "paired_placement_trials": 552,
+  "cache_sizes_tested": 16,
+  "page_counts_tested": 7,
+  "warm_laps": 3,
+  "timer": "serialized RDTSCP calibrated against QueryPerformanceCounter",
+  "windows_pmu_page_walk_source": false,
+  "turbo_and_background_activity": "uncontrolled"
+}
